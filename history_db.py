@@ -12,7 +12,7 @@ from utility.utils import config_dict
 class HistoryDB:
     def __init__(self, db_path=None):
         if db_path is None:
-            db_path = os.path.join(os.path.dirname(config_dict['db_path']), 'history.db')
+            db_path = config_dict.get('history_db_path', os.path.join(os.path.dirname(config_dict['db_path']), 'history.db'))
         self.db_path = db_path
         self._init_db()
     
