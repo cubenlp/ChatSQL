@@ -1,5 +1,7 @@
 # 本地数据库路径
 db_path: ./DB/SQL.db
+# 历史记录和收藏数据库路径
+history_db_path: ./DB/history.db
 
 # 表结构信息
 TABLE: # 
